@@ -1,0 +1,45 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bgblur {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: url("./images/miles-morales-in-red-jacket-dark-desktop-wallpaper-cover.jpg");
+  background-color: rgb(236, 231, 231);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: blur(20px);
+  /* z-index: 0; */
+}
+
+.clock {
+  width: 300px;
+  height: 300px;
+  background-color: rgb(206, 208, 208);
+  background: transparent;
+  border-radius: 20px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 64px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  color: rgba(248, 245, 245, 1);
+  position: absolute;
+  /* background-image: url("./images/print tree.png"); */
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
